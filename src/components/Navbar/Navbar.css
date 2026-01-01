@@ -1,0 +1,82 @@
+.nv-root {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  background: linear-gradient(180deg, rgba(0,0,0,0.9), rgba(0,0,0,0.7));
+  backdrop-filter: blur(10px);
+}
+
+.nv-root * {
+  box-sizing: border-box;
+  all: unset;
+}
+
+.nv-root {
+  all: initial;
+  font-family: inherit;
+}
+
+.nv-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.2rem 4vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nv-logo {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  cursor: default;
+}
+
+.nv-links {
+  display: flex;
+  gap: 2.4rem;
+}
+
+.nv-link {
+  font-size: 0.9rem;
+  color: #fff;
+  opacity: 0.85;
+  cursor: pointer;
+  position: relative;
+}
+
+.nv-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 1px;
+  background: #fff;
+  transition: width 0.3s ease;
+}
+
+.nv-link:hover::after {
+  width: 100%;
+}
+
+.nv-resume {
+  font-size: 0.8rem;
+  padding: 0.45rem 1.1rem;
+  border: 1px solid rgba(255,255,255,0.35);
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.nv-resume:hover {
+  background: #fff;
+  color: #000;
+}
+
+@media (max-width: 900px) {
+  .nv-links {
+    display: none;
+  }
+}

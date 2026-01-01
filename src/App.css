@@ -1,0 +1,37 @@
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* PREVENT WHITE FLASH */
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+}
+
+/* LOADER */
+.loader {
+  position: fixed;
+  inset: 0;
+  background-color: #000;
+  z-index: 9999;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  color: #fff;
+}
+
+.loader-line {
+  display: block;
+  font-size: clamp(1.8rem, 4vw, 3.5rem);
+  font-weight: 500;
+  line-height: 1.1;
+}

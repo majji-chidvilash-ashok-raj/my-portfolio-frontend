@@ -1,0 +1,136 @@
+.contact-section {
+  background: #000;
+  color: #fff;
+  padding: 9rem 0;
+}
+
+.contact-container {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 4vw;
+}
+
+.contact-content {
+  display: flex;
+  flex-direction: column;
+  opacity: 1;
+}
+
+.contact-title {
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+}
+
+.contact-intro {
+  font-size: 1rem;
+  line-height: 1.7;
+  opacity: 0.7;
+  margin-bottom: 3rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 0.8rem 0;
+  font-size: 0.95rem;
+  color: #fff;
+  outline: none;
+  caret-color: #fff;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+.contact-form input:-webkit-autofill,
+.contact-form input:-webkit-autofill:hover,
+.contact-form input:-webkit-autofill:focus,
+.contact-form textarea:-webkit-autofill,
+.contact-form textarea:-webkit-autofill:hover,
+.contact-form textarea:-webkit-autofill:focus {
+  -webkit-text-fill-color: #fff;
+  -webkit-box-shadow: 0 0 0px 1000px #000 inset;
+  box-shadow: 0 0 0px 1000px #000 inset;
+  transition: background-color 9999s ease-in-out 0s;
+}
+
+button {
+  margin-top: 1.5rem;
+  align-self: flex-start;
+  background: none;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  padding: 0.7rem 1.6rem;
+  color: #fff;
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+button:hover {
+  background: #fff;
+  color: #000;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+
+.success-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.6rem;
+  margin-top: 3rem;
+  text-align: center;
+  opacity: 1;
+}
+
+.checkmark {
+  width: 64px;
+  height: 64px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkmark svg {
+  width: 30px;
+  height: 30px;
+  fill: none;
+  stroke: #fff;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.success-state p {
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
+
+@media (max-width: 600px) {
+  .contact-section {
+    padding: 6rem 0;
+  }
+}

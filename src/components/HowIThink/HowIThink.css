@@ -1,0 +1,66 @@
+.think-section {
+  height: 100vh;
+  background: #000;
+  color: #fff;
+  overflow: hidden;
+}
+
+.think-track {
+  display: flex;
+  height: 100%;
+}
+
+.think-panel {
+  position: relative;
+  min-width: 100vw;
+  height: 100%;
+  padding: 0 12vw;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+.think-bg-word {
+  position: absolute;
+  top: 50%;
+  left: 10vw;
+  transform: translateY(-50%);
+  font-size: clamp(6rem, 18vw, 14rem);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+ color: rgba(255, 255, 255, 0.09);
+
+  pointer-events: none;
+  user-select: none;
+}
+
+
+.think-index {
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  opacity: 0.5;
+  margin-bottom: 1.5rem;
+}
+
+.think-title {
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  max-width: 520px;
+}
+
+.think-divider {
+  width: 40px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.25);
+  margin-bottom: 1.5rem;
+}
+
+.think-text {
+  max-width: 460px;
+  font-size: 1rem;
+  line-height: 1.6;
+  opacity: 0.75;
+}

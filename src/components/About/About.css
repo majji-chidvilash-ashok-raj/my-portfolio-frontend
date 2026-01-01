@@ -1,0 +1,152 @@
+.about-section {
+  background: #000;
+  color: #fff;
+  padding: 9rem 0;
+}
+
+.about-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 4vw;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 6rem;
+}
+
+.about-copy {
+  max-width: 580px;
+}
+
+.about-title {
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+}
+
+.about-accent {
+  width: 48px;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.6);
+  margin-bottom: 2rem;
+}
+
+.about-lead {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  margin-bottom: 1.6rem;
+  opacity: 0.95;
+}
+
+.about-body {
+  font-size: 1rem;
+  line-height: 1.7;
+  opacity: 0.7;
+  margin-bottom: 1.2rem;
+}
+
+.principles-grid {
+  margin-top: 3.5rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.6rem;
+}
+
+.principle-card {
+  padding: 1.6rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  will-change: transform;
+}
+
+.principle-card h4 {
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 0.6rem;
+}
+
+.principle-card p {
+  font-size: 0.9rem;
+  opacity: 0.65;
+  line-height: 1.6;
+}
+
+.education-block {
+  padding-top: 4.4rem;
+}
+
+.education-title {
+  font-size: 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  opacity: 0.5;
+  margin-bottom: 2rem;
+}
+
+.education-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.education-card {
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.education-card h4 {
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 0.4rem;
+}
+
+.education-card p {
+  font-size: 0.85rem;
+  opacity: 0.65;
+  margin-bottom: 0.2rem;
+}
+
+.education-card span {
+  font-size: 0.75rem;
+  opacity: 0.45;
+}
+
+.skeleton {
+  height: 60px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.05) 25%,
+    rgba(255, 255, 255, 0.12) 37%,
+    rgba(255, 255, 255, 0.05) 63%
+  );
+  background-size: 400% 100%;
+  animation: shimmer 1.4s ease infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+.fallback-note {
+  margin-top: 1.5rem;
+  font-size: 0.75rem;
+  opacity: 0.45;
+}
+
+@media (max-width: 900px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+
+  .principles-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-block {
+    padding-top: 0;
+  }
+}

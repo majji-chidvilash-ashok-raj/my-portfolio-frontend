@@ -1,0 +1,94 @@
+.pp-root {
+  background: #000;
+  color: #fff;
+  padding: 8rem 4vw 6rem;
+}
+
+.pp-header {
+  max-width: 900px;
+  margin-bottom: 4rem;
+}
+
+.pp-title {
+  font-size: clamp(2.6rem, 5vw, 3.6rem);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.pp-sub {
+  font-size: 0.95rem;
+  opacity: 0.6;
+  max-width: 600px;
+  line-height: 1.7;
+}
+
+.pp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2.4rem;
+}
+
+.pp-card {
+  border: 1px solid rgba(255,255,255,0.08);
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.pp-card:hover {
+  border-color: rgba(255,255,255,0.25);
+  transform: translateY(-4px);
+}
+
+.pp-icon {
+  font-size: 1.6rem;
+  opacity: 0.8;
+}
+
+.pp-body h3 {
+  font-size: 1.05rem;
+  font-weight: 500;
+}
+
+.pp-body p {
+  font-size: 0.85rem;
+  opacity: 0.6;
+  line-height: 1.6;
+}
+
+.pp-links {
+  display: flex;
+  gap: 0.9rem;
+  margin-top: auto;
+}
+
+.pp-links a {
+  font-size: 0.75rem;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 999px;
+  color: #fff;
+  text-decoration: none;
+  opacity: 0.7;
+  transition: 
+    opacity 0.25s ease,
+    border-color 0.25s ease,
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.pp-links a:hover {
+  opacity: 1;
+  border-color: rgba(255,255,255,0.35);
+  background: rgba(255,255,255,0.05);
+  transform: translateY(-1px);
+}
+
+
+@media (max-width: 600px) {
+  .pp-root {
+    padding-top: 6rem;
+  }
+}

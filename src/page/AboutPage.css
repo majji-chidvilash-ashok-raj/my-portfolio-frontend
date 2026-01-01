@@ -1,0 +1,130 @@
+.ap-root {
+  background: #000;
+  color: #fff;
+  padding: 8rem 4vw 6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 8rem;
+}
+
+/* HERO */
+.ap-hero {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.ap-hero-left h1 {
+  font-size: clamp(3rem, 6vw, 4.4rem);
+  font-weight: 600;
+  line-height: 1.05;
+}
+
+.ap-hero-sub {
+  margin-top: 1.6rem;
+  font-size: 1rem;
+  opacity: 0.7;
+  max-width: 420px;
+}
+
+/* IMAGE — B&W → COLOR ON HOVER */
+.ap-hero-right img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  filter: grayscale(100%) contrast(1.1);
+  transition: filter 0.6s ease;
+}
+
+.ap-hero-right img:hover {
+  filter: grayscale(0%) contrast(1);
+}
+
+/* HIGHLIGHT */
+.ap-highlight {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.ap-highlight p {
+  font-size: 1.6rem;
+  line-height: 1.4;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
+/* SECTIONS */
+.ap-section {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.ap-section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 1.2rem;
+  font-weight: 500;
+}
+
+.ap-section p {
+  font-size: 1rem;
+  line-height: 1.75;
+  opacity: 0.7;
+  margin-bottom: 1rem;
+}
+
+/* QUOTE */
+.ap-quote {
+  max-width: 700px;
+  margin: 0 auto;
+  border-left: 2px solid rgba(255,255,255,0.2);
+  padding-left: 2rem;
+}
+
+.ap-quote p {
+  font-size: 1.3rem;
+  line-height: 1.5;
+  opacity: 0.8;
+}
+
+/* BACK BUTTON AT BOTTOM */
+.ap-back {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.ap-back button {
+  background: none;
+  border: 1px solid rgba(255,255,255,0.3);
+  color: #fff;
+  padding: 0.6rem 1.6rem;
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.ap-back button:hover {
+  background: #fff;
+  color: #000;
+  border-color: #fff;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+  .ap-hero {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .ap-hero-left h1 {
+    font-size: 2.6rem;
+  }
+
+  .ap-highlight p {
+    font-size: 1.3rem;
+  }
+}
